@@ -1,12 +1,6 @@
+-- Grounded in gilles-brassard-ai (sources/launchpad_token.move, src/main.rs, scripts/rea_inspector.py, scripts/rsi_engine.py, symbol=BRASSARD)
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
-  deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
+def gilles_brassard_aiInitialPrice : Nat := 100000
+def gilles_brassard_aiSlope : Nat := 10
+def gilles_brassard_aiDecimals : Nat := 9
 end LeanVerify
